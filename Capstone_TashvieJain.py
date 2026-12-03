@@ -15,7 +15,7 @@ print(df.describe())
     # Application Date is a string instead of a datetime
     # Loan Amount a string instead of number
     # Profit is a string instead of number
-# There are some negative amounts that should be investigated to ensure that they are supposed to be present.
+# There are some negative amounts that should be investigated to ensure that they are supposed to be there.
 
 # Create a copy for cleaning
 df_clean = df.copy()
